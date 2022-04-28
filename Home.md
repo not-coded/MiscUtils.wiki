@@ -7,5 +7,5 @@ Code Utilities is a (spigot) plugin designed for players who want utility, featu
 
 # Pages
 
-* [Commands](https://github.com/EssentialsX/Essentials/wiki/Commands)
-* [Permissions](https://github.com/EssentialsX/Essentials/wiki/Permissions)
+* [Commands](https://github.com/not-coded/Code-Utilities/wiki/Commands)
+* [Permissions](https://github.com/not-coded/Code-Utilities/wiki/Permissions)
