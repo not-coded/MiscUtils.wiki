@@ -1,8 +1,8 @@
 # Commands
-This is a list of commands that Code Utilities has:
+This is a list of commands that MiscUtils has:
 | Command | Argument(s) | Aliases |
 | ------------- |:-------------:| -----:|
-| code-utilities | help/about/update/reload | cut, codeutilities, codeut, cu, ut |
+| miscutils | help/about/update/reload | mu, miscut, utils, miscutilities, misc-utilities |
 | heal | player | regeneration |
 | feed | player | food, eat |
 | god | player | invincible |
