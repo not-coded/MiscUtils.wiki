@@ -7,6 +7,7 @@ This is a list of commands that MiscUtils has:
 | feed | player | food, eat |
 | god | player | invincible |
 | fly | player | flight |
+| ping | player | latency
 | gamemode | survival/creative/spectator/adventure - player | gm |
 | gms | player |
 | gmc | player |
