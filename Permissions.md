@@ -14,6 +14,8 @@ This is a list of permissions that MiscUtils has:
 | god | | miscutils.god |
 | fly | player | miscutils.fly.others |
 | fly | | miscutils.fly |
+| ping | | miscutils.ping
+| ping | player | miscutils.ping.others
 | gamemode | | miscutils.gamemode |
 | gamemode | survival | miscutils.gamemode.survival / miscutils.gamemode.all
 | gamemode | creative | miscutils.gamemode.creative / miscutils.gamemode.all
